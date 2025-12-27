@@ -35,11 +35,6 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		3A84D5502EFFE65200C4279C /* folder hygiene */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "folder hygiene";
-			sourceTree = "<group>";
-		};
 		3A84D5602EFFE65300C4279C /* folder hygieneTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "folder hygieneTests";
@@ -48,6 +43,11 @@
 		3A84D56A2EFFE65300C4279C /* folder hygieneUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "folder hygieneUITests";
+			sourceTree = "<group>";
+		};
+		3A84D5902F00176600C4279C /* folder hygiene */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "folder hygiene";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -81,10 +81,10 @@
 			isa = PBXGroup;
 			children = (
 				3A84D57A2F00154600C4279C /* README.md */,
-				3A84D5502EFFE65200C4279C /* folder hygiene */,
 				3A84D5602EFFE65300C4279C /* folder hygieneTests */,
 				3A84D56A2EFFE65300C4279C /* folder hygieneUITests */,
 				3A84D54F2EFFE65200C4279C /* Products */,
+				3A84D5902F00176600C4279C /* folder hygiene */,
 			);
 			sourceTree = "<group>";
 		};
@@ -114,7 +114,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				3A84D5502EFFE65200C4279C /* folder hygiene */,
+				3A84D5902F00176600C4279C /* folder hygiene */,
 			);
 			name = "folder hygiene";
 			packageProductDependencies = (

@@ -83,20 +83,20 @@ FileItem {
   modifiedAt
   lastOpenedAt?
 }
-Kroki
+**Kroki**
 FileManager.contentsOfDirectory
 Resource values (.fileSizeKey, .contentModificationDateKey)
 Filtrowanie: PDF / JPG / PNG / DOCX
-DoD
+**DoD**
 Lista plików dostępna w ViewModelu
-2.2 Inbox List UI
+## 2.2 Inbox List UI
 List
 Kolumny: nazwa, rozmiar, data
 Obsługa selection
-DoD
+**DoD**
 Wybór pliku aktualizuje selectedFile
 Etap 3 — Podgląd dokumentów
-3.1 Preview
+## 3.1 Preview
 Layout: NavigationSplitView lub HStack
 PDF → PDFKit (PDFView)
 Obraz → NSImage
@@ -106,7 +106,7 @@ Fallback UI dla błędów
 DoD
 Kliknięcie pliku pokazuje podgląd
 Etap 4 — Inbox Workflow
-4.1 Akcje
+## 4.1 Akcje
 Keep / Move
 Delete → FileManager.trashItem
 Skip
@@ -115,7 +115,7 @@ Po akcji: następny plik
 Lista się aktualizuje
 DoD
 Wszystkie akcje działają na realnych plikach
-4.2 Skróty klawiszowe
+## 4.2 Skróty klawiszowe
 Keep → Enter
 Delete → ⌫
 Skip → →
