@@ -1,0 +1,8 @@
+//
+//  .gitignore
+//  folder hygiene
+//
+//  Created by Adrian Kozłowski on 27/12/2025.
+//
+
+.vscode/

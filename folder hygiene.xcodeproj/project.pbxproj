@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		3A7DEB622F00265000D59796 /* .gitignore in Sources */ = {isa = PBXBuildFile; fileRef = 3A7DEB612F00264800D59796 /* .gitignore */; };
 		3A84D57B2F00154D00C4279C /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 3A84D57A2F00154600C4279C /* README.md */; };
 /* End PBXBuildFile section */
 
@@ -28,6 +29,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		3A7DEB612F00264800D59796 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = .gitignore; sourceTree = "<group>"; };
 		3A84D54E2EFFE65200C4279C /* folder hygiene.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "folder hygiene.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		3A84D55D2EFFE65300C4279C /* folder hygieneTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "folder hygieneTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		3A84D5672EFFE65300C4279C /* folder hygieneUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "folder hygieneUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -80,6 +82,7 @@
 		3A84D5452EFFE65200C4279C = {
 			isa = PBXGroup;
 			children = (
+				3A7DEB612F00264800D59796 /* .gitignore */,
 				3A84D57A2F00154600C4279C /* README.md */,
 				3A84D5602EFFE65300C4279C /* folder hygieneTests */,
 				3A84D56A2EFFE65300C4279C /* folder hygieneUITests */,
@@ -243,6 +246,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3A7DEB622F00265000D59796 /* .gitignore in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

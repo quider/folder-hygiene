@@ -83,6 +83,7 @@ FileItem {
   modifiedAt
   lastOpenedAt?
 }
+```
 **Kroki**
 FileManager.contentsOfDirectory
 Resource values (.fileSizeKey, .contentModificationDateKey)
@@ -113,33 +114,36 @@ Skip
 Zachowanie
 Po akcji: następny plik
 Lista się aktualizuje
-DoD
+**DoD**
 Wszystkie akcje działają na realnych plikach
 ## 4.2 Skróty klawiszowe
 Keep → Enter
 Delete → ⌫
 Skip → →
 Move → M
-DoD
+**DoD**
 Da się obsłużyć Inbox bez myszy
 Etap 5 — Historia i Undo
-5.1 Operation Log
+## 5.1 Operation Log
+```swift
 FileOperation {
   type: move | trash
   fromURL
   toURL?
   timestamp
 }
-Kroki
+```
+**Kroki**
 Stack ostatnich 50 operacji
 Zapis do JSON
 Undo
 Move: pełne undo
 Trash: best-effort (jeśli system zwróci URL)
-DoD
+**DoD**
 „Undo last action” działa
 Etap 6 — Folder Hygiene (Analiza)
-6.1 AnalysisService
+## 6.1 AnalysisService
+```swift
 HygieneReport {
   totalCount
   totalSize
@@ -147,44 +151,45 @@ HygieneReport {
   largeFiles
   badNames
 }
-Heurystyki
+```
+**Heurystyki**
 stare pliki (np. >90 dni)
 duże pliki (np. >200MB)
 złe nazwy (scan_001.pdf, IMG_1234.jpg)
-DoD
+**DoD**
 Raport generuje sensowne wyniki
 6.2 UI Raportu
-Overview
+**Overview**
 Sekcje z listami
 Sortowanie + zaznaczanie
-DoD
+**DoD**
 Czytelny raport dla usera
-Etap 7 — Hygiene Actions
-7.1 Sugestie
+# Etap 7 — Hygiene Actions
+## 7.1 Sugestie
 Old files → Move to Archive
 Bad names → Rename
 Large files → Move / Open
 Zasady
 Brak automatu
 Preview + potwierdzenie
-DoD
+**DoD**
 Batch actions działają
-Etap 8 — Jakość produktu
-8.1 Settings
+# Etap 8 — Jakość produktu
+## 8.1 Settings
 Extensions
 Progi dni / rozmiaru
 Preset „Downloads”
-8.2 Performance
+## 8.2 Performance
 Operacje plikowe w background (Task)
 UI tylko na MainActor
-8.3 App Store readiness
+## 8.3 App Store readiness
 Sandbox OK
 Brak auto-usuwania
 Jasny onboarding
-DoD
+**DoD**
 Build przechodzi TestFlight
-Etap 9 — Opcjonalny wyróżnik
-9.1 Triage Mode
+# Etap 9 — Opcjonalny wyróżnik
+## 9.1 Triage Mode
 Fullscreen
 Duże przyciski
 Licznik „Inbox Zero”
